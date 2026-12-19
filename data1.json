@@ -48,6 +48,10 @@
         {
           "label": "ESPN1 · tvf90.com",
           "url": "https://tvf90.com/online.php?stream=espn"
+        },
+        {
+          "label": "ESPN · tvf90.com",
+          "url": "https://tvf90.com/canal.php?stream=espn"
         }
       ]
     },
@@ -712,6 +716,10 @@
         {
           "label": "DSports+ · tvf90.com",
           "url": "https://tvf90.com/online.php?stream=dsportsplus"
+        },
+        {
+          "label": "DSports · tv-90.com",
+          "url": "https://tv-90.com/drm/dsports.php"
         }
       ]
     },
