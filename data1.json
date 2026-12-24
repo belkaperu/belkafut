@@ -52,6 +52,10 @@
         {
           "label": "ESPN · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=espn"
+        },
+        {
+          "label": "ESPN · tvf90.com",
+          "url": "https://tvf90.com/canal.php?stream=espn"
         }
       ]
     },
@@ -103,6 +107,10 @@
         {
           "label": "ESPN2 · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=espn2"
+        },
+        {
+          "label": "ESPN 2 · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=espn2"
         }
       ]
     },
@@ -162,6 +170,10 @@
         {
           "label": "ESPN 3 · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=espn3"
+        },
+        {
+          "label": "ESPN 3 · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=espn3"
         }
       ]
     },
@@ -290,6 +302,10 @@
         {
           "label": "Fox Sports · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=foxsports"
+        },
+        {
+          "label": "Fox Sports · tvf90.com",
+          "url": "https://tvf90.com/1.php?stream=foxsports"
         }
       ]
     },
@@ -624,6 +640,10 @@
         {
           "label": "Liga 1 Max · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=liga1max"
+        },
+        {
+          "label": "Liga 1 MAX · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=liga1max"
         }
       ]
     },
@@ -720,6 +740,14 @@
         {
           "label": "DSports · tv-90.com",
           "url": "https://streamxhd.com/live1.php?stream=dsports"
+        },
+        {
+          "label": "DSports · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=dsports"
+        },
+        {
+          "label": "DSports · tv-90.com",
+          "url": "https://tv-90.com/drm/dsports.php"
         }
       ]
     },
@@ -774,6 +802,10 @@
         {
           "label": "DSports Plus · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=dsportsplus"
+        },
+        {
+          "label": "DSports Plus · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=dsportsplus"
         }
       ]
     },
@@ -828,6 +860,10 @@
         {
           "label": "TyC Sports · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=tycsports"
+        },
+        {
+          "label": "TyC Sports · tvf90.com",
+          "url": "https://tvf90.com/hd.php?stream=tycsports"
         }
       ]
     },
@@ -989,6 +1025,10 @@
         {
           "label": "Telemundo · tvf90.com",
           "url": "https://streamxhd.com/live1.php?stream=telemundo"
+        },
+        {
+          "label": "Telemundo · tvf90.com",
+          "url": "https://tvf90.com/online/canal.php?stream=telemundo"
         }
       ]
     },
